@@ -31,6 +31,7 @@ Tutta Italia.
 | Passione Amiga Day, Spoleto | Evento piccolo e ricorrente, ma manca un sito ufficiale stabile verificato |
 | SMAU Napoli | È stata verificata una sola tappa recente; storico insufficiente per definirla una serie annuale locale |
 | Meet-up LoRa / The Things Network locali | Comunità attive, ma nessuna conferenza pubblica annuale italiana formalmente verificata |
+| IOTHINGS World, Milano | Ultima edizione a ottobre 2023; l'organizzatore risulta in liquidazione (verificato a novembre 2026) |
 
 ## Limiti e manutenzione
 

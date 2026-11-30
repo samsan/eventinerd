@@ -199,7 +199,46 @@ a:focus-visible {
 
 .event-heading {
   grid-area: heading;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   min-width: 0;
+}
+
+.copy-link {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 7px;
+  background: var(--surface);
+  color: var(--muted);
+  transition: color 160ms ease, border-color 160ms ease, background-color 160ms ease;
+}
+
+.copy-link:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.copy-link.is-copied {
+  border-color: var(--brand);
+  background: var(--brand);
+  color: #ffffff;
+}
+
+.copy-link svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.2;
 }
 
 .event-card h2 {
@@ -236,26 +275,22 @@ a:focus-visible {
   grid-area: tags;
   display: flex;
   flex-wrap: wrap;
-  gap: 0;
-  margin: 2px 0 0;
+  gap: 6px;
+  margin: 6px 0 0;
   padding: 0;
   list-style: none;
 }
 
 .tags li {
-  display: flex;
-  align-items: center;
-  color: var(--muted);
-  font-size: 0.62rem;
-  font-weight: 600;
-}
-
-.tags li + li::before {
-  width: 1px;
-  height: 0.7rem;
-  margin: 0 7px;
-  background: var(--line-strong);
-  content: "";
+  padding: 2px 9px;
+  border: 1px solid #cfe2db;
+  border-radius: 999px;
+  background: #edf5f2;
+  color: #0b4f40;
+  font-size: 0.7rem;
+  font-weight: 650;
+  line-height: 1.5;
+  white-space: nowrap;
 }
 
 .event-meta {
