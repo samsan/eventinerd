@@ -22,14 +22,75 @@ const allItalianRegions = [
 ];
 
 window.EVENTS = [
+  {
+    name: "Fiera dell'Elettronica e del Radioamatore di Gonzaga",
+    url: "https://www.fieramillenaria.it/",
+    description: "Fiera semestrale di elettronica, radiantistica, componentistica e strumentazione nel quartiere fieristico di Gonzaga.",
+    location: "Gonzaga (MN)",
+    region: "Lombardia",
+    months: [3, 9],
+    period: "Fine marzo e fine settembre",
+    tags: ["elettronica", "radioamatori", "componenti", "hardware", "fiera"]
+  },
+  {
+    name: "Expo Elettronica",
+    url: "https://www.expoelettronica.it/",
+    description: "Circuito di mostre mercato di elettronica, informatica, radiantistica e retrocomputing in più città del Centro-Nord.",
+    location: "Itinerante: Busto Arsizio, Forlì, Cerea e altre sedi",
+    region: "Sede variabile",
+    regions: ["Emilia-Romagna", "Lombardia", "Umbria", "Veneto"],
+    months: [2, 5, 11],
+    period: "Più tappe durante l'anno",
+    tags: ["elettronica", "radioamatori", "retrocomputing", "fiera"]
+  },
+  {
+    name: "m0leCon",
+    url: "https://m0lecon.it/",
+    description: "Conferenza di sicurezza informatica e finale CTF internazionale organizzate dal team pwnthem0le del Politecnico di Torino.",
+    location: "Torino (TO)",
+    region: "Piemonte",
+    months: [],
+    period: "Periodo variabile, di recente in primavera",
+    tags: ["cybersecurity", "CTF", "security research", "università"]
+  },
+  {
+    name: "Cloud-Native Days Italy",
+    url: "https://cloudnativedaysitaly.org/",
+    description: "Conferenza community su Kubernetes e cloud native, nata come Kubernetes Community Days Italy.",
+    location: "Bologna (BO)",
+    region: "Emilia-Romagna",
+    months: [5, 6],
+    period: "Maggio-giugno",
+    tags: ["Kubernetes", "cloud native", "DevOps", "CNCF"]
+  },
+  {
+    name: "Electric Dreams",
+    url: "https://museo.freaknet.org/",
+    description: "Raduno annuale del Museo Interattivo di Archeologia Informatica dedicato al restauro di computer storici e alla cultura hacker.",
+    location: "Rende (CS)",
+    region: "Calabria",
+    months: [7],
+    period: "Fine luglio",
+    tags: ["retrocomputing", "restauro", "storia informatica", "hackerspace"]
+  },
+  {
+    name: "WMF - We Make Future",
+    url: "https://www.wemakefuture.it/",
+    description: "Fiera e festival internazionale su innovazione digitale, AI e tecnologia, con conferenze, area espositiva e startup.",
+    location: "Bologna (BO)",
+    region: "Emilia-Romagna",
+    months: [6],
+    period: "Di solito a fine giugno",
+    tags: ["innovazione", "AI", "cultura digitale", "startup"]
+  },
  {
     name: "Mercatino di Marzaglia 2.0",
     url: "https://www.marzaglia.it/",
     description: "Storico mercatino e mostra scambio dedicato all'usato per radio, elettronica, componenti e strumentazione, attivo da oltre 30 anni.",
-    location: "Gonzaga (MN)",
-    region: "Lombardia",
+    location: "Marzaglia, Modena (MO)",
+    region: "Emilia-Romagna",
     months: [5, 9],
-    period: "Tipicamente il secondo sabato di maggio e di settembre",
+    period: "Un sabato di maggio e uno di settembre",
     tags: ["elettronica", "radio", "mostra scambio", "hardware", "mercatino"]
  },
  {
@@ -38,8 +99,8 @@ window.EVENTS = [
     description: "Evento annuale gratuito sulla cybersecurity creato dalla community di Red Hot Cyber per diffondere cultura, competenze e consapevolezza sui temi della sicurezza informatica e dell'innovazione digitale.",
     location: "Roma (RM)",
     region: "Lazio",
-    months: [4, 5, 11],
-    period: "Variabile (storicamente in novembre, aprile o maggio)",
+    months: [4, 5],
+    period: "Primavera (aprile-maggio)",
     tags: ["cybersecurity", "innovazione digitale", "hacker etico", "capture the flag", "intelligenza artificiale", "rischio informatico", "workshop"]
  }, 
  {
@@ -125,11 +186,12 @@ window.EVENTS = [
   {
     name: "Fiera dell'Elettronica di Consumo",
     url: "https://fieradellelettronica.net/",
-    description: "Fiera di elettronica e componenti con un'area Ham Radio dedicata alle associazioni e agli appassionati.",
-    location: "Vicenza (VI)",
-    region: "Veneto",
-    months: [3],
-    period: "Di solito a metà marzo",
+    description: "Circuito di fiere di elettronica e componenti con un'area Ham Radio dedicata alle associazioni e agli appassionati.",
+    location: "Itinerante: Modena, Brescia, Bologna e altre sedi",
+    region: "Sede variabile",
+    regions: ["Emilia-Romagna", "Lombardia", "Veneto"],
+    months: [3, 10, 11],
+    period: "Più tappe durante l'anno, soprattutto in autunno",
     tags: ["elettronica", "radioamatori", "componenti", "hardware"]
   },
   {
@@ -158,8 +220,8 @@ window.EVENTS = [
     description: "Conferenza annuale gratuita del GDG Bari su Android, web, cloud, AI e sviluppo software.",
     location: "Bari (BA)",
     region: "Puglia",
-    months: [11],
-    period: "Di solito in novembre",
+    months: [11, 12],
+    period: "Fine novembre - dicembre",
     tags: ["Google", "Android", "cloud", "AI", "web"]
   },
   {
@@ -179,8 +241,8 @@ window.EVENTS = [
     description: "Conferenza community-driven su software open source, sviluppo, infrastrutture, sicurezza e sostenibilità tecnologica.",
     location: "Firenze (FI)",
     region: "Toscana",
-    months: [4],
-    period: "Aprile",
+    months: [3, 4],
+    period: "Marzo-aprile",
     tags: ["open source", "Linux", "cloud", "cybersecurity"]
   },
   {
@@ -189,7 +251,7 @@ window.EVENTS = [
     description: "Conferenza nazionale sulla cybersecurity che riunisce ricerca, università, industria e istituzioni.",
     location: "Sede italiana variabile",
     region: "Sede variabile",
-    regions: ["Lazio", "Lombardia", "Piemonte", "Sardegna", "Toscana"],
+    regions: ["Campania", "Emilia-Romagna", "Puglia", "Sardegna", "Toscana"],
     months: [2, 4],
     period: "Febbraio-aprile",
     tags: ["cybersecurity", "security research", "università"]
@@ -200,8 +262,8 @@ window.EVENTS = [
     description: "Conferenza italiana sulla sicurezza informatica con sessioni tecniche, dimostrazioni e confronto professionale.",
     location: "Bologna (BO)",
     region: "Emilia-Romagna",
-    months: [5, 11],
-    period: "Primavera e autunno",
+    months: [5, 6, 11],
+    period: "Maggio-giugno e novembre",
     tags: ["cybersecurity", "hacking", "security research"]
   },
   {
@@ -210,8 +272,8 @@ window.EVENTS = [
     description: "Conferenza e training camp sulla sicurezza informatica, con contenuti tecnici e attività community-driven.",
     location: "Roma (RM)",
     region: "Lazio",
-    months: [9],
-    period: "Settembre",
+    months: [9, 10],
+    period: "Fine settembre - inizio ottobre",
     tags: ["cybersecurity", "hacking", "security research"]
   },
   {
@@ -267,16 +329,6 @@ window.EVENTS = [
     tags: ["automazione", "IIoT", "Industria 4.0", "robotica"]
   },
   {
-    name: "IOTHINGS World",
-    url: "https://iothings.world/en/",
-    description: "Evento professionale su IoT e Industry 4.0 con Wireless Forum dedicato anche a LoRaWAN, LPWAN e 5G.",
-    location: "Milano (MI)",
-    region: "Lombardia",
-    months: [10],
-    period: "Di solito in ottobre",
-    tags: ["IoT", "IIoT", "LoRaWAN", "LPWAN", "5G"]
-  },
-  {
     name: "Vintage Computer Festival Italia",
     url: "https://vintagecomputerclubitalia.it/",
     description: "Festival di computer storici funzionanti, dalle macchine Olivetti ai sistemi Apple, Commodore e console classiche.",
@@ -288,12 +340,12 @@ window.EVENTS = [
   },
   {
     name: "Brusaretro",
-    url: "https://www.vareseretrocomputing.it/",
+    url: "https://www.brusaretro.it/",
     description: "Piccola mostra community di computer e console vintage, arrivata alla diciottesima edizione nel 2025.",
     location: "Brusaporto (BG)",
     region: "Lombardia",
     months: [11],
-    period: "Prima domenica di novembre",
+    period: "Una domenica di inizio novembre",
     tags: ["retrocomputing", "console", "community"]
   },
   {
@@ -329,11 +381,11 @@ window.EVENTS = [
   {
     name: "GoLab",
     url: "https://www.golab.io/",
-    description: "Conferenza internazionale dedicata al linguaggio Go e alla sua community di sviluppatori.",
-    location: "Firenze (FI)",
-    region: "Toscana",
-    months: [11],
-    period: "Di solito in novembre",
+    description: "Conferenza internazionale dedicata al linguaggio Go e alla sua community di sviluppatori, dal 2026 insieme a RustLab.",
+    location: "Bologna (BO), prima a Firenze",
+    region: "Emilia-Romagna",
+    months: [10, 11],
+    period: "Autunno (ottobre-novembre)",
     tags: ["Go", "software development", "community"]
   },
   {
@@ -352,8 +404,8 @@ window.EVENTS = [
     description: "Edizione primaverile romana di Codemotion dedicata a cloud, AI, frontend, DevOps e community software.",
     location: "Roma (RM)",
     region: "Lazio",
-    months: [4],
-    period: "Di solito in aprile",
+    months: [3, 4],
+    period: "Fine marzo - aprile",
     tags: ["software development", "cloud", "AI", "DevOps"]
   },
   {
@@ -371,11 +423,11 @@ window.EVENTS = [
     name: "SMAU",
     url: "https://www.smau.it/",
     description: "Serie italiana di eventi sull'innovazione digitale con startup, imprese, pubbliche amministrazioni e tecnologie.",
-    location: "Sedi italiane multiple",
+    location: "Milano e tappe regionali",
     region: "Sede variabile",
-    regions: ["Campania", "Lombardia", "Puglia"],
-    months: [3, 5, 10, 12],
-    period: "Più edizioni durante l'anno",
+    regions: ["Abruzzo", "Lombardia", "Marche", "Umbria"],
+    months: [6, 10, 11, 12],
+    period: "Milano in autunno, tappe regionali durante l'anno",
     tags: ["innovazione digitale", "startup", "pubblica amministrazione"]
   },
   {
@@ -394,8 +446,8 @@ window.EVENTS = [
     description: "Manifestazione nazionale su innovazione e tecnologie digitali nella pubblica amministrazione.",
     location: "Roma (RM)",
     region: "Lazio",
-    months: [5],
-    period: "Di solito in maggio",
+    months: [5, 6],
+    period: "Maggio-giugno",
     tags: ["PA digitale", "smart city", "innovazione", "e-government"]
   },
   {
@@ -415,8 +467,8 @@ window.EVENTS = [
     description: "Conferenza su Frontend, Backend, AI Application e Software Architecture.",
     location: "Catania (CT)",
     region: "Sicilia",
-    months: [1, 6],
-    period: "Giugno / Gennaio",
+    months: [6],
+    period: "Giugno",
     tags: ["frontend", "backend", "AI", "software architecture"]
   },
   {
@@ -481,13 +533,14 @@ window.EVENTS = [
     tags: ["Laravel", "PHP", "web development"]
   },
   {
-    name: "WordCamp Italia / Pisa",
-    url: "https://dev.events",
-    description: "Conferenza sull'ecosistema WordPress, PHP, accessibilità, web development e architettura CMS.",
-    location: "Pisa (PI) / Itinerante",
-    region: "Toscana",
-    months: [11],
-    period: "Di solito in novembre",
+    name: "WordCamp (edizioni italiane)",
+    url: "https://central.wordcamp.org/schedule/",
+    description: "Conferenze della community WordPress su PHP, accessibilità, web development e architettura CMS.",
+    location: "Più città, di recente Torino e Pisa",
+    region: "Sede variabile",
+    regions: ["Piemonte", "Toscana"],
+    months: [5, 11],
+    period: "Maggio (Torino) e novembre (Pisa) nelle edizioni recenti",
     tags: ["WordPress", "PHP", "web development", "CMS"]
   },
   {
@@ -504,19 +557,20 @@ window.EVENTS = [
     name: "Security Summit",
     url: "https://securitysummit.it/",
     description: "Summit pluri-tappa su Cyber Risk, Regulatory Compliance, Enterprise Defense e Threat Intelligence.",
-    location: "Napoli / Roma / Milano",
+    location: "Milano / Napoli / Roma / Verona",
     region: "Sede variabile",
-    regions: ["Campania", "Lazio", "Lombardia"],
-    months: [5, 6, 10],
-    period: "Maggio (NA) / Giugno (RM) / Autunno (MI)",
+    regions: ["Campania", "Lazio", "Lombardia", "Veneto"],
+    months: [3, 5, 6, 9, 10],
+    period: "Marzo (MI), maggio-settembre (NA), giugno (RM), ottobre (VR)",
     tags: ["cybersecurity", "cyber risk", "compliance", "threat intelligence"]
   },
   {
     name: "CyberChallenge.IT",
     url: "https://cyberchallenge.it/",
     description: "Programma e competizione nazionale per giovani talenti su Ethical Hacking, Capture The Flag (CTF) e Crittografia.",
-    location: "Torino (TO) / Nazionale",
-    region: "Piemonte",
+    location: "Finale nazionale in sede variabile",
+    region: "Sede variabile",
+    regions: ["Campania", "Piemonte"],
     months: [7],
     period: "Finale in luglio",
     tags: ["cybersecurity", "CTF", "ethical hacking", "cryptography"]
@@ -578,13 +632,13 @@ window.EVENTS = [
     location: "Roma (RM) / Milano (MI)",
     region: "Sede variabile",
     regions: ["Lazio", "Lombardia"],
-    months: [9],
-    period: "Di solito in settembre",
+    months: [9, 10],
+    period: "Settembre-ottobre",
     tags: ["AWS", "cloud architecture", "serverless", "distributed systems"]
   },
   {
     name: "ServerlessDays Milano",
-    url: "https://dev.events",
+    url: "https://milan.serverlessdays.io/",
     description: "Conferenza verticale su architetture Serverless, Event-driven Computing e Cloud Native.",
     location: "Milano (MI)",
     region: "Lombardia",
@@ -593,11 +647,12 @@ window.EVENTS = [
     tags: ["serverless", "cloud native", "event-driven", "software architecture"]
   },
   {
-    name: "Global Azure Italy",
-    url: "https://aspitalia.com/",
-    description: "Evento community su Microsoft Azure, Cloud Computing, Edge Infrastructure e DevOps.",
-    location: "Milano (MI) / Online",
-    region: "Lombardia",
+    name: "Global Azure (edizioni italiane)",
+    url: "https://globalazure.net/",
+    description: "Eventi community della Global Azure week su Microsoft Azure, cloud computing, AI e DevOps.",
+    location: "Più città: Milano, Torino, Veneto, Puglia, Pordenone",
+    region: "Sede variabile",
+    regions: ["Friuli-Venezia Giulia", "Lombardia", "Piemonte", "Puglia", "Veneto"],
     months: [4],
     period: "Di solito in aprile",
     tags: ["Azure", "cloud", "DevOps", "Microsoft"]
@@ -638,7 +693,7 @@ window.EVENTS = [
     description: "Conferenza della community italiana sui metodi agili applicati a sviluppo software, prodotti e organizzazioni.",
     location: "Sede italiana variabile",
     region: "Sede variabile",
-    regions: ["Calabria", "Emilia-Romagna", "Lazio", "Lombardia", "Toscana"],
+    regions: ["Calabria", "Emilia-Romagna", "Lazio", "Lombardia", "Toscana", "Veneto"],
     months: [11],
     period: "Novembre",
     tags: ["agile", "software development", "product management"]
@@ -656,12 +711,12 @@ window.EVENTS = [
   {
     name: "Better Software",
     url: "https://www.bettersoftware.it/",
-    description: "Conferenza su progettazione, sviluppo e gestione di prodotti software, processi e organizzazioni tecniche.",
+    description: "Conferenza GrUSP su green software, sostenibilità digitale e qualità nello sviluppo software.",
     location: "Milano (MI)",
     region: "Lombardia",
     months: [12],
     period: "Dicembre",
-    tags: ["software development", "product management", "agile"]
+    tags: ["green software", "sostenibilità", "software development"]
   },
   {
     name: "Data Saturday Pordenone",
@@ -689,8 +744,8 @@ window.EVENTS = [
     description: "Conferenza annuale della community Google Developer di Catania su sviluppo, cloud, mobile, web e AI.",
     location: "Catania (CT)",
     region: "Sicilia",
-    months: [10, 11],
-    period: "Ottobre-novembre",
+    months: [11],
+    period: "Di solito a metà novembre",
     tags: ["software development", "Google Cloud", "mobile", "AI"]
   },
   {
@@ -709,8 +764,8 @@ window.EVENTS = [
     description: "Conferenza annuale della community Google Developer di Pisa su sviluppo software e tecnologie Google.",
     location: "Pisa (PI)",
     region: "Toscana",
-    months: [10, 11],
-    period: "Ottobre-novembre",
+    months: [4],
+    period: "Di solito in aprile",
     tags: ["software development", "Google Cloud", "web development", "AI"]
   },
   {
@@ -760,8 +815,8 @@ window.EVENTS = [
     description: "Unconference residenziale su software craftsmanship, progettazione, testing e pratiche di sviluppo.",
     location: "Rimini (RN)",
     region: "Emilia-Romagna",
-    months: [9],
-    period: "Settembre",
+    months: [9, 10],
+    period: "Fine settembre - inizio ottobre",
     tags: ["software craftsmanship", "testing", "software development"]
   },
   {

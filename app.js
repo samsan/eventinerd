@@ -66,6 +66,36 @@
     return item;
   };
 
+  const linkIcon =
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>';
+  const checkIcon =
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+
+  const createCopyButton = (event) => {
+    const button = createElement("button", "copy-link");
+    button.type = "button";
+    button.innerHTML = linkIcon;
+    button.title = "Copia link";
+    button.setAttribute("aria-label", `Copia il link di ${event.name}`);
+    button.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(event.url);
+      } catch {
+        window.prompt("Copia il link:", event.url);
+        return;
+      }
+      button.innerHTML = checkIcon;
+      button.title = "Link copiato";
+      button.classList.add("is-copied");
+      setTimeout(() => {
+        button.innerHTML = linkIcon;
+        button.title = "Copia link";
+        button.classList.remove("is-copied");
+      }, 1500);
+    });
+    return button;
+  };
+
   const createCard = (event) => {
     const link = createElement("a", "", `${event.name} ↗`);
     link.href = event.url;
@@ -84,7 +114,7 @@
     event.tags.forEach((tag) => tags.append(createElement("li", "", tag)));
 
     const heading = createElement("div", "event-heading");
-    heading.append(title);
+    heading.append(createCopyButton(event), title);
 
     const meta = createElement("dl", "event-meta");
     meta.append(
