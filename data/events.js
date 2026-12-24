@@ -36,10 +36,10 @@ window.EVENTS = [
     name: "Expo Elettronica",
     url: "https://www.expoelettronica.it/",
     description: "Circuito di mostre mercato di elettronica, informatica, radiantistica e retrocomputing in più città del Centro-Nord.",
-    location: "Itinerante: Busto Arsizio, Forlì, Cerea e altre sedi",
+    location: "Itinerante: Busto Arsizio, Forlì, Cerea, Bastia Umbra e altre sedi",
     region: "Sede variabile",
     regions: ["Emilia-Romagna", "Lombardia", "Umbria", "Veneto"],
-    months: [2, 5, 11],
+    months: [2, 3, 5, 10, 11],
     period: "Più tappe durante l'anno",
     tags: ["elettronica", "radioamatori", "retrocomputing", "fiera"]
   },
@@ -49,8 +49,8 @@ window.EVENTS = [
     description: "Conferenza di sicurezza informatica e finale CTF internazionale organizzate dal team pwnthem0le del Politecnico di Torino.",
     location: "Torino (TO)",
     region: "Piemonte",
-    months: [],
-    period: "Periodo variabile, di recente in primavera",
+    months: [3],
+    period: "Di solito in marzo",
     tags: ["cybersecurity", "CTF", "security research", "università"]
   },
   {
@@ -86,9 +86,10 @@ window.EVENTS = [
  {
     name: "Mercatino di Marzaglia 2.0",
     url: "https://www.marzaglia.it/",
-    description: "Storico mercatino e mostra scambio dedicato all'usato per radio, elettronica, componenti e strumentazione, attivo da oltre 30 anni.",
-    location: "Marzaglia, Modena (MO)",
-    region: "Emilia-Romagna",
+    description: "Storico mercatino e mostra scambio dedicato all'usato per radio, elettronica, componenti e strumentazione, attivo da oltre 30 anni: a Gonzaga nel 2026, a Modena la tappa annunciata per maggio 2027.",
+    location: "Gonzaga (MN) / Modena (MO)",
+    region: "Sede variabile",
+    regions: ["Emilia-Romagna", "Lombardia"],
     months: [5, 9],
     period: "Un sabato di maggio e uno di settembre",
     tags: ["elettronica", "radio", "mostra scambio", "hardware", "mercatino"]
@@ -105,7 +106,7 @@ window.EVENTS = [
  }, 
  {
     name: "Product Heroes Conference",
-    url: "https://www.productheroes.it/product-heroes-conference-2026/",
+    url: "https://www.productheroes.it/conference/",
     description: "Evento annuale dedicato al product management in Italia, con focus su sviluppo di prodotti digitali, strategie data-driven e AI.",
     location: "Assago (MI)",
     region: "Lombardia",
@@ -190,8 +191,8 @@ window.EVENTS = [
     location: "Itinerante: Modena, Brescia, Bologna e altre sedi",
     region: "Sede variabile",
     regions: ["Emilia-Romagna", "Lombardia", "Veneto"],
-    months: [3, 10, 11],
-    period: "Più tappe durante l'anno, soprattutto in autunno",
+    months: [1, 2, 3, 10, 11],
+    period: "Più tappe tra gennaio e marzo e in autunno",
     tags: ["elettronica", "radioamatori", "componenti", "hardware"]
   },
   {
@@ -334,8 +335,8 @@ window.EVENTS = [
     description: "Festival di computer storici funzionanti, dalle macchine Olivetti ai sistemi Apple, Commodore e console classiche.",
     location: "Nettuno (RM), nelle edizioni recenti",
     region: "Lazio",
-    months: [],
-    period: "In primavera, data variabile",
+    months: [4, 5],
+    period: "In primavera, nel 2026 a fine maggio",
     tags: ["retrocomputing", "storia informatica", "vintage hardware"]
   },
   {
@@ -472,14 +473,13 @@ window.EVENTS = [
     tags: ["frontend", "backend", "AI", "software architecture"]
   },
   {
-    name: "Italian C++ Conference / C++ Day",
+    name: "C++ Day",
     url: "https://italiancpp.org/",
-    description: "Evento incentrato sul linguaggio C++, High Performance Computing e architetture di sistema.",
-    location: "Roma (RM) / Pavia (PV)",
-    region: "Sede variabile",
-    regions: ["Lazio", "Lombardia"],
-    months: [6, 10],
-    period: "Giugno / Ottobre",
+    description: "Giornata gratuita della Italian C++ Community sul linguaggio C++, High Performance Computing e architetture di sistema.",
+    location: "Pavia (PV)",
+    region: "Lombardia",
+    months: [10],
+    period: "Un sabato di ottobre",
     tags: ["C++", "HPC", "system architecture", "performance"]
   },
   {
@@ -498,8 +498,8 @@ window.EVENTS = [
     description: "Conferenza internazionale in Italia dedicata a JavaScript, TypeScript, framework web e architetture frontend.",
     location: "Bologna (BO)",
     region: "Emilia-Romagna",
-    months: [4],
-    period: "Aprile",
+    months: [4, 6],
+    period: "Di solito in aprile, nel 2027 a giugno",
     tags: ["JavaScript", "TypeScript", "web development"]
   },
   {
@@ -536,11 +536,11 @@ window.EVENTS = [
     name: "WordCamp (edizioni italiane)",
     url: "https://central.wordcamp.org/schedule/",
     description: "Conferenze della community WordPress su PHP, accessibilità, web development e architettura CMS.",
-    location: "Più città, di recente Torino e Pisa",
+    location: "Più città, di recente Torino, Verona e Pisa",
     region: "Sede variabile",
-    regions: ["Piemonte", "Toscana"],
-    months: [5, 11],
-    period: "Maggio (Torino) e novembre (Pisa) nelle edizioni recenti",
+    regions: ["Piemonte", "Toscana", "Veneto"],
+    months: [5, 10, 11],
+    period: "Maggio (Torino), ottobre (Verona) e novembre (Pisa) nelle edizioni recenti",
     tags: ["WordPress", "PHP", "web development", "CMS"]
   },
   {
@@ -561,7 +561,7 @@ window.EVENTS = [
     region: "Sede variabile",
     regions: ["Campania", "Lazio", "Lombardia", "Veneto"],
     months: [3, 5, 6, 9, 10],
-    period: "Marzo (MI), maggio-settembre (NA), giugno (RM), ottobre (VR)",
+    period: "Marzo e settembre (MI), maggio (NA), giugno (RM), ottobre (VR)",
     tags: ["cybersecurity", "cyber risk", "compliance", "threat intelligence"]
   },
   {
@@ -618,11 +618,11 @@ window.EVENTS = [
   {
     name: "MLOpsDay",
     url: "https://mlopsday.it/",
-    description: "Evento su MLOps, infrastruttura AI, Model Deployment e orchestrazione GPU.",
+    description: "Evento GrUSP su MLOps, infrastruttura AI, Model Deployment e orchestrazione GPU; prima edizione a ottobre 2026.",
     location: "Bologna (BO)",
     region: "Emilia-Romagna",
     months: [10],
-    period: "Di solito in ottobre",
+    period: "Ottobre (prima edizione nel 2026)",
     tags: ["MLOps", "AI infrastructure", "model deployment", "GPU"]
   },
   {
@@ -660,12 +660,12 @@ window.EVENTS = [
   {
     name: "DevConf",
     url: "https://devconf.it/",
-    description: "Evento biennale su Open Source Development, Etica del Codice e progetti Linux territoriali.",
+    description: "Evento biennale su Open Source Development, Etica del Codice e progetti Linux territoriali: prima edizione nel 2026, la prossima attesa nel 2028.",
     location: "Pavia (PV) / Itinerante",
     region: "Lombardia",
     months: [7],
-    period: "Biennale, di solito in luglio",
-    tags: ["open source", "ethics", "linux", "software development"]
+    period: "Biennale, luglio (prima edizione 2026, prossima attesa nel 2028)",
+    tags: ["open source", "ethics", "Linux", "software development"]
   },
   {
     name: "End Summer Camp",
@@ -734,8 +734,8 @@ window.EVENTS = [
     description: "Conferenza annuale della community Google Developer locale su programmazione, cloud, web, mobile e AI.",
     location: "Campobasso (CB)",
     region: "Molise",
-    months: [9, 10],
-    period: "Settembre-ottobre",
+    months: [9],
+    period: "Di solito intorno al 20 settembre",
     tags: ["software development", "Google Cloud", "mobile", "AI"]
   },
   {
@@ -779,6 +779,56 @@ window.EVENTS = [
     tags: ["software development", "Google Cloud", "mobile", "AI"]
   },
   {
+    name: "DevFest Basilicata",
+    url: "https://gdg.community.dev/gdg-basilicata/",
+    description: "Conferenza annuale della community Google Developer lucana su sviluppo, cloud, web e AI, ogni anno in una sede diversa.",
+    location: "Basilicata, di recente Matera, Potenza e Tito",
+    region: "Basilicata",
+    months: [],
+    period: "Periodo variabile (giugno-novembre)",
+    tags: ["software development", "Google Cloud", "mobile", "AI"]
+  },
+  {
+    name: "DevFest Milano",
+    url: "https://gdg.community.dev/gdg-milano/",
+    description: "Conferenza annuale delle community GDG Milano e GDG Cloud Milano su sviluppo, cloud, web e AI.",
+    location: "Milano (MI)",
+    region: "Lombardia",
+    months: [10, 11],
+    period: "Di solito in ottobre",
+    tags: ["software development", "Google Cloud", "mobile", "AI"]
+  },
+  {
+    name: "DevFest Modena",
+    url: "https://devfest.modena.it/",
+    description: "Conferenza annuale della community Google Developer di Modena, su due giorni tra talk e workshop.",
+    location: "Modena (MO)",
+    region: "Emilia-Romagna",
+    months: [10],
+    period: "Primo weekend di ottobre",
+    tags: ["software development", "Google Cloud", "mobile", "AI"]
+  },
+  {
+    name: "DevFest Napoli",
+    url: "https://www.napolidevfest.it/",
+    description: "Conferenza annuale del GDG Napoli con area espositiva, startup e giochi indipendenti a Città della Scienza.",
+    location: "Napoli (NA)",
+    region: "Campania",
+    months: [10],
+    period: "Di solito a metà ottobre",
+    tags: ["software development", "Google Cloud", "mobile", "AI", "startup"]
+  },
+  {
+    name: "DevFest Vicenza",
+    url: "https://devfestvicenza.it/",
+    description: "Conferenza annuale della community Google Developer di Vicenza su sviluppo, cloud, web e AI.",
+    location: "Vicenza (VI)",
+    region: "Veneto",
+    months: [6],
+    period: "Prima metà di giugno",
+    tags: ["software development", "Google Cloud", "mobile", "AI"]
+  },
+  {
     name: "Milan Games Week & Cartoomics - Retrogaming",
     url: "https://www.milangamesweek.it/",
     description: "Area della manifestazione milanese dedicata anche a retrogaming, storia del videogioco e cultura digitale.",
@@ -805,8 +855,8 @@ window.EVENTS = [
     description: "Conferenza internazionale su privacy, protezione dei dati, sicurezza, regolazione e tecnologie digitali.",
     location: "Venezia (VE)",
     region: "Veneto",
-    months: [4],
-    period: "Aprile",
+    months: [4, 5],
+    period: "Aprile-maggio",
     tags: ["privacy", "cybersecurity", "data protection"]
   },
   {
@@ -820,14 +870,188 @@ window.EVENTS = [
     tags: ["software craftsmanship", "testing", "software development"]
   },
   {
-    name: "RetroCampus",
-    url: "https://retrocampus.com/",
-    description: "Incontro dell'associazione Retrocomputer Club Italia dedicato a retrocomputing, restauro e storia informatica.",
-    location: "Sede italiana variabile",
+    name: "Firenze Vintage Bit",
+    url: "https://www.firenzevintagebit.it/",
+    description: "Raduno annuale di retrocomputing attivo dal 2009, con esposizione di computer e console storici funzionanti.",
+    location: "Lastra a Signa (FI)",
+    region: "Toscana",
+    months: [11],
+    period: "Ultima domenica di novembre",
+    tags: ["retrocomputing", "storia informatica", "console", "community"]
+  },
+  {
+    name: "A Bit of History",
+    url: "https://mupin.it/festival-a-bit-of-history/",
+    description: "Festival biennale del Museo Piemontese dell'Informatica su storia del computer e cultura digitale, con talk, mostre e laboratori; ultima edizione nel 2026.",
+    location: "Torino / Settimo Torinese (TO)",
+    region: "Piemonte",
+    months: [4, 10],
+    period: "Biennale: aprile nel 2024, inizio ottobre nel 2026",
+    tags: ["retrocomputing", "storia informatica", "cultura digitale"]
+  },
+  {
+    name: "Mostra Scambio Radio Genovese",
+    url: "https://www.arigenova.it/mostra-scambio-radio-genovese.html",
+    description: "Mostra scambio tra privati di radio, componenti e strumenti usati, organizzata dalla sezione ARI di Genova.",
+    location: "Genova (GE)",
+    region: "Liguria",
+    months: [10],
+    period: "Secondo sabato di ottobre",
+    tags: ["radioamatori", "radio", "elettronica", "mostra scambio"]
+  },
+  {
+    name: "Fiera Mercato Nazionale del Radioamatore",
+    url: "https://www.aripescara.org/",
+    description: "Fiera storica della sezione ARI di Pescara su radio, elettronica e autocostruzione, arrivata alla 60ª edizione nel 2026.",
+    location: "Pescara / Montesilvano (PE)",
+    region: "Abruzzo",
+    months: [11],
+    period: "Ultimo weekend di novembre",
+    tags: ["radioamatori", "elettronica", "autocostruzione", "fiera"]
+  },
+  {
+    name: "Convegno Romagna VHF-UHF-SHF",
+    url: "https://www.ariravenna.it/",
+    description: "Convegno tecnico dell'ARI di Ravenna sulle bande VHF, UHF e SHF, con premiazione dei contest.",
+    location: "Cervia (RA)",
+    region: "Emilia-Romagna",
+    months: [11],
+    period: "Metà novembre",
+    tags: ["radioamatori", "VHF", "microonde", "antenne"]
+  },
+  {
+    name: "Fiere dell'Elettronica Prometeo",
+    url: "https://www.prometeoeventi.it/categoria-fiera/elettronica/",
+    description: "Circuito di fiere di elettronica, informatica, componenti e usato in più città.",
+    location: "Itinerante: Scandiano, Empoli, Genova, Pistoia e Salsomaggiore",
     region: "Sede variabile",
-    regions: ["Emilia-Romagna", "Lombardia", "Toscana"],
+    regions: ["Emilia-Romagna", "Liguria", "Toscana"],
+    months: [1, 2, 3, 10, 11],
+    period: "Più tappe tra ottobre e marzo",
+    tags: ["elettronica", "componenti", "hardware", "fiera"]
+  },
+  {
+    name: "CloudConf",
+    url: "https://cloudconf.it/",
+    description: "Conferenza su cloud, architetture software, DevOps e AI, con una giornata di talk e workshop dedicati.",
+    location: "Torino (TO)",
+    region: "Piemonte",
+    months: [3, 4, 5],
+    period: "Primavera (marzo-maggio)",
+    tags: ["cloud", "DevOps", "AI", "software architecture"]
+  },
+  {
+    name: "DrupalCamp Italy",
+    url: "https://www.drupalcampitaly.it/",
+    description: "Conferenza nazionale della community Drupal su sviluppo, sicurezza, accessibilità e AI.",
+    location: "Sede variabile, di recente Roma e Bologna",
+    region: "Sede variabile",
+    regions: ["Emilia-Romagna", "Lazio"],
+    months: [10, 11],
+    period: "Ottobre-novembre",
+    tags: ["Drupal", "PHP", "CMS", "open source"]
+  },
+  {
+    name: "FOSS4G-IT & OSMit",
+    url: "https://www.foss4g.it/",
+    description: "Conferenza italiana su software geografico libero e OpenStreetMap, organizzata da GFOSS.it e Wikimedia Italia.",
+    location: "Sede variabile, di recente Padova e Trento",
+    region: "Sede variabile",
+    regions: ["Trentino-Alto Adige", "Veneto"],
     months: [],
     period: "Periodo variabile",
-    tags: ["retrocomputing", "storia informatica", "hardware"]
+    tags: ["GIS", "OpenStreetMap", "open source", "open data"]
+  },
+  {
+    name: "Working Software Conference",
+    url: "https://www.agilemovement.it/workingsoftware/",
+    description: "Conferenza no profit dell'Italian Agile Movement su sviluppo, architetture e pratiche per il software che funziona.",
+    location: "Reggio Emilia (RE)",
+    region: "Emilia-Romagna",
+    months: [6],
+    period: "Seconda metà di giugno",
+    tags: ["software development", "software architecture", "agile"]
+  },
+  {
+    name: "ITDevCon",
+    url: "https://itdevcon.it/",
+    description: "Conferenza europea dedicata a Delphi, con un'edizione primaverile più breve a Roma.",
+    location: "Roma (RM) / Milano (MI)",
+    region: "Sede variabile",
+    regions: ["Lazio", "Lombardia"],
+    months: [5, 11],
+    period: "Novembre, edizione breve in maggio",
+    tags: ["Delphi", "software development"]
+  },
+  {
+    name: ".NET Conference",
+    url: "https://www.dotnetconference.it/",
+    description: "Conferenza annuale gratuita delle community UGIdotNET e Azure Meetup Milano su .NET, cloud e AI.",
+    location: "Milano (MI) / Online",
+    region: "Lombardia",
+    months: [11, 12],
+    period: "Fine novembre - dicembre",
+    tags: [".NET", "Microsoft", "software development", "community"]
+  },
+  {
+    name: "Milan0Day",
+    url: "https://k1nd4sus.it/",
+    description: "Conferenza di cybersecurity organizzata dal team CTF K!nd4SUS all'Università degli Studi di Milano.",
+    location: "Milano (MI)",
+    region: "Lombardia",
+    months: [5],
+    period: "Maggio",
+    tags: ["cybersecurity", "CTF", "security research", "università"]
+  },
+  {
+    name: "AI Week",
+    url: "https://www.aiweek.it/",
+    description: "Fiera e conferenza internazionale sull'intelligenza artificiale per imprese, professionisti e sviluppatori.",
+    location: "Rho (MI)",
+    region: "Lombardia",
+    months: [5],
+    period: "Seconda metà di maggio",
+    tags: ["AI", "innovazione", "imprese", "fiera"]
+  },
+  {
+    name: "Ital-IA",
+    url: "https://www.consorzio-cini.it/index.php/it/labaiis-home",
+    description: "Convegno nazionale del CINI sull'intelligenza artificiale, con workshop tematici e una giornata plenaria.",
+    location: "Sede variabile, di recente Napoli, Trieste e Roma",
+    region: "Sede variabile",
+    regions: ["Campania", "Friuli-Venezia Giulia", "Lazio"],
+    months: [5, 6],
+    period: "Maggio-giugno",
+    tags: ["AI", "ricerca", "università"]
+  },
+  {
+    name: "Svilupparty",
+    url: "https://www.ipid.dev/",
+    description: "Raduno annuale degli sviluppatori italiani di videogiochi, con talk e giochi indipendenti da provare.",
+    location: "Bologna (BO)",
+    region: "Emilia-Romagna",
+    months: [5],
+    period: "Di solito il secondo weekend di maggio",
+    tags: ["game development", "videogiochi", "indie", "community"]
+  },
+  {
+    name: "First Playable",
+    url: "https://www.firstplayable.it/",
+    description: "Evento professionale di IIDEA per chi sviluppa videogiochi, con incontri con publisher, workshop e premi.",
+    location: "Firenze (FI)",
+    region: "Toscana",
+    months: [6, 7],
+    period: "Giugno, nel 2024 a inizio luglio",
+    tags: ["game development", "videogiochi", "imprese"]
+  },
+  {
+    name: "Festival della Scienza",
+    url: "https://www.festivalscienza.it/",
+    description: "Festival diffuso di divulgazione scientifica e tecnologica con incontri, laboratori e mostre in tutta la città.",
+    location: "Genova (GE)",
+    region: "Liguria",
+    months: [10, 11],
+    period: "Fine ottobre - inizio novembre",
+    tags: ["scienza", "ricerca", "tecnologia", "divulgazione"]
   }
 ];
